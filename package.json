@@ -1,0 +1,17 @@
+{
+  "name": "smartcampuscomplaint",
+  "version": "1.0.0",
+  "description": "Smart Campus Complaint Portal with Supabase Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "smartcampus",
+    "complaint-portal",
+    "supabase",
+    "render"
+  ],
+  "author": "srivishnu77777",
+  "license": "MIT"
+}
