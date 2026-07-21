@@ -41,6 +41,9 @@
 
     <!-- Quick Navigation Actions -->
     <div class="nav-actions">
+      <div id="supabase-status-badge" title="Project: wbyamomabfdvcygjvsvp" style="display: flex; align-items: center; gap: 6px; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 20px; padding: 4px 10px; font-size: 0.75rem; color: #10B981; font-weight: 600;">
+        <span style="width: 7px; height: 7px; background: #10B981; border-radius: 50%; box-shadow: 0 0 8px #10B981;"></span> Supabase Connected
+      </div>
       <button class="btn btn-glass btn-sm" data-view="landing">Landing</button>
       <button class="btn btn-glass btn-sm" data-view="login">Login</button>
       <button class="btn btn-primary btn-sm" data-view="student-dashboard">Dashboard &rarr;</button>
@@ -788,6 +791,10 @@
 
   <!-- Toast Container -->
   <div id="toast-container" class="toast-container"></div>
+
+  <!-- Supabase Cloud Backend Integration -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-config.js"></script>
 
   <!-- Application JavaScript Modules -->
   <script src="js/mock-data.js"></script>
