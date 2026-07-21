@@ -126,5 +126,26 @@ const INITIAL_MOCK_DATA = {
     { id: "nt-1", title: "Complaint CMP-9042 Status Updated", message: "Elena Rostova marked status as 'Investigating'", time: "10 mins ago", unread: true },
     { id: "nt-2", title: "AI Department Routing Complete", message: "Complaint CMP-9041 routed to IT Infrastructure", time: "1 hour ago", unread: true },
     { id: "nt-3", title: "System Maintenance Notice", message: "Smart Campus AI database optimized successfully", time: "3 hours ago", unread: false }
+  ],
+
+  users: [
+    {
+      id: "usr-001",
+      email: "jordan.hayes@campus.edu",
+      name: "Jordan Hayes",
+      role: "student",
+      studentId: "STU-2024-8841",
+      department: "Computer Science & Engineering",
+      avatar: "JH"
+    },
+    {
+      id: "usr-002",
+      email: "elena.rostova@campus.edu",
+      name: "Elena Rostova",
+      role: "staff",
+      staffId: "STF-2022-4109",
+      department: "Electrical & HVAC Maintenance",
+      avatar: "ER"
+    }
   ]
 };
