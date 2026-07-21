@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Campus Complaint Portal | Next-Gen AI Resolution OS</title>
+  <meta name="description" content="A futuristic AI-powered campus complaint resolution system with Linear & Vercel dark luxury aesthetic.">
+  
+  <!-- CSS Style Files -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/components.css">
+  
+  <!-- Chart.js for Dark Neon Graphics -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- Ambient Glowing Orbs & Interactive Particle Canvas -->
+  <canvas id="particle-canvas"></canvas>
+  <div id="mouse-glow" class="mouse-glow"></div>
+  <div class="ambient-orb orb-1"></div>
+  <div class="ambient-orb orb-2"></div>
+
+  <!-- TOP DEMO NAVIGATION BAR (ROLE & VIEW SWITCHER) -->
+  <header class="top-demo-nav">
+    <a href="#" class="brand-logo" data-view="landing">
+      <div class="logo-icon-wrap">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+      </div>
+      <span>Smart<span class="gradient-purple-text">Campus</span></span>
+    </a>
+
+    <!-- Live Perspective Switcher -->
+    <div class="nav-role-switcher">
+      <button class="role-tab-btn" data-role="student" onclick="App.setRole('student')">Student View</button>
+      <button class="role-tab-btn" data-role="staff" onclick="App.setRole('staff')">Staff View</button>
+      <button class="role-tab-btn" data-role="admin" onclick="App.setRole('admin')">Admin View</button>
+    </div>
+
+    <!-- Quick Navigation Actions -->
+    <div class="nav-actions">
+      <button class="btn btn-glass btn-sm" data-view="landing">Landing</button>
+      <button class="btn btn-glass btn-sm" data-view="login">Login</button>
+      <button class="btn btn-primary btn-sm" data-view="student-dashboard">Dashboard &rarr;</button>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       1. LANDING PAGE VIEW
+       ========================================================================== -->
+  <div id="view-landing" class="landing-view view-container">
+    
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-pill">
+        <span class="dot"></span> Smart Campus AI OS 3.0 Live
+      </div>
+      <h1 class="hero-title">
+        Campus Resolutions Powered by <span class="gradient-purple-text">Next-Gen AI</span>
+      </h1>
+      <p class="hero-subtitle">
+        Empower students, staff, and administrators with automated routing, real-time tracking, and predictive facilities analytics.
+      </p>
+      <div class="hero-cta-group">
+        <button class="btn btn-primary btn-lg" data-view="student-dashboard">
+          Launch Portal &rarr;
+        </button>
+        <button class="btn btn-glass btn-lg" data-view="login">
+          Sign In to Account
+        </button>
+      </div>
+
+      <!-- Floating 3D Dashboard Mockup Preview -->
+      <div class="hero-preview-wrapper">
+        <div class="hero-preview-card">
+          <div class="preview-browser-bar">
+            <span class="browser-dot dot-red"></span>
+            <span class="browser-dot dot-yellow"></span>
+            <span class="browser-dot dot-green"></span>
+            <div class="browser-address">https://portal.smartcampus.ai/dashboard</div>
+          </div>
+          <div class="preview-content-grid">
+            <div class="preview-sidebar">
+              <div style="font-weight: 700; font-size: 0.85rem; color: var(--accent); margin-bottom: 16px;">✦ AI RESOLUTION HUB</div>
+              <div style="display: flex; flex-direction: column; gap: 8px;">
+                <div style="padding: 8px 12px; border-radius: 8px; background: rgba(124, 58, 237, 0.2); font-size: 0.8rem; color: #FFF;">Overview</div>
+                <div style="padding: 8px 12px; border-radius: 8px; font-size: 0.8rem; color: var(--text-muted);">Complaints (28)</div>
+                <div style="padding: 8px 12px; border-radius: 8px; font-size: 0.8rem; color: var(--text-muted);">AI Diagnostics</div>
+                <div style="padding: 8px 12px; border-radius: 8px; font-size: 0.8rem; color: var(--text-muted);">Reports</div>
+              </div>
+            </div>
+            <div class="preview-main">
+              <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 16px;">
+                <div style="background: rgba(255,255,255,0.03); padding: 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.06);">
+                  <div style="font-size: 0.7rem; color: var(--text-muted);">Total Complaints</div>
+                  <div style="font-size: 1.4rem; font-weight: 800; color: #FFF;">1,420</div>
+                </div>
+                <div style="background: rgba(255,255,255,0.03); padding: 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.06);">
+                  <div style="font-size: 0.7rem; color: var(--text-muted);">Active Staff</div>
+                  <div style="font-size: 1.4rem; font-weight: 800; color: var(--accent);">48 Ready</div>
+                </div>
+                <div style="background: rgba(255,255,255,0.03); padding: 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.06);">
+                  <div style="font-size: 0.7rem; color: var(--text-muted);">Resolution Rate</div>
+                  <div style="font-size: 1.4rem; font-weight: 800; color: var(--status-resolved);">96.4%</div>
+                </div>
+              </div>
+              <div style="height: 180px; background: rgba(0,0,0,0.3); border-radius: 12px; border: 1px dashed rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; color: var(--text-dim); font-size: 0.85rem;">
+                ✦ Interactive Neural Analytics Canvas Ready
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="features-section">
+      <div class="section-header">
+        <div class="section-tag">ENGINEERED FOR EXCELLENCE</div>
+        <h2 class="section-title">Built for Modern Campus Workflows</h2>
+        <p class="section-subtitle">A unified portal connecting students, technical staff, and university administrators in real-time.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="glass-card feature-card glass-card-hover">
+          <div class="feature-icon-box">⚡</div>
+          <h3>Instant Complaint Tracking</h3>
+          <p>End-to-end status visibility with automated SMS & portal notifications at every step of resolution.</p>
+        </div>
+
+        <div class="glass-card feature-card glass-card-hover">
+          <div class="feature-icon-box">🧠</div>
+          <h3>AI Department Routing</h3>
+          <p>Machine learning auto-tags categories, assigns urgency scores, and dispatches qualified technicians.</p>
+        </div>
+
+        <div class="glass-card feature-card glass-card-hover">
+          <div class="feature-icon-box">📊</div>
+          <h3>Executive Analytics</h3>
+          <p>Comprehensive heatmaps, department performance breakdown, and exportable PDF/Excel reports.</p>
+        </div>
+
+        <div class="glass-card feature-card glass-card-hover">
+          <div class="feature-icon-box">🛡️</div>
+          <h3>Enterprise Security</h3>
+          <p>Role-based access control (RBAC), SSO authentication, and encrypted document attachments.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Grid -->
+    <section class="stats-section">
+      <div class="stats-grid">
+        <div>
+          <div class="stat-number gradient-purple-text">1,420+</div>
+          <div class="stat-label">Complaints Resolved</div>
+        </div>
+        <div>
+          <div class="stat-number gradient-purple-text">8,450</div>
+          <div class="stat-label">Active Campus Users</div>
+        </div>
+        <div>
+          <div class="stat-number gradient-purple-text">12</div>
+          <div class="stat-label">University Departments</div>
+        </div>
+        <div>
+          <div class="stat-number gradient-purple-text">96.4%</div>
+          <div class="stat-label">Resolution Satisfaction Rate</div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 12px;">
+            <div class="logo-icon-wrap">✦</div>
+            <span>Smart<span class="gradient-purple-text">Campus</span></span>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.85rem; max-width: 320px;">
+            Next-generation AI campus complaint portal and automated facilities OS.
+          </p>
+        </div>
+        <div style="display: flex; gap: 40px;">
+          <div>
+            <div style="font-weight: 700; font-size: 0.85rem; margin-bottom: 10px;">Platform</div>
+            <div style="color: var(--text-dim); font-size: 0.82rem; display: flex; flex-direction: column; gap: 6px;">
+              <span>Student Portal</span>
+              <span>Staff Dashboard</span>
+              <span>Admin Analytics</span>
+            </div>
+          </div>
+          <div>
+            <div style="font-weight: 700; font-size: 0.85rem; margin-bottom: 10px;">Security</div>
+            <div style="color: var(--text-dim); font-size: 0.82rem; display: flex; flex-direction: column; gap: 6px;">
+              <span>SOC2 Type II</span>
+              <span>FERPA Compliant</span>
+              <span>Privacy Policy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Smart Campus Inc. All rights reserved.</span>
+        <span>Designed with Linear & Vercel aesthetics.</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ==========================================================================
+       2. AUTHENTICATION PAGES (LOGIN & REGISTER)
+       ========================================================================== -->
+  <div id="view-login" class="view-container hidden" style="padding-top: 100px;">
+    <div style="max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 32px;" class="glass-card">
+      <div style="padding: 40px; background: rgba(124, 58, 237, 0.08); display: flex; flex-direction: column; justify-content: space-between;">
+        <div>
+          <div class="hero-pill">✦ AI Portal Sign In</div>
+          <h2 style="font-size: 2rem; margin-bottom: 12px;">Welcome Back to Smart Campus</h2>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Sign in with your university credentials to manage tickets, view staff assignments, or inspect analytics.</p>
+        </div>
+        <div style="margin-top: 40px; font-size: 0.8rem; color: var(--text-dim);">Protected by 256-bit SSL encryption.</div>
+      </div>
+      <div style="padding: 40px;">
+        <h3 style="margin-bottom: 20px;">Sign In</h3>
+        <form onsubmit="event.preventDefault(); App.navigate('student-dashboard'); UI.showToast('Logged in successfully!', 'success');">
+          <div class="form-group">
+            <label class="form-label">University Email</label>
+            <input type="email" class="form-control" value="jordan.hayes@campus.edu" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control" value="••••••••••••" required>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; font-size: 0.82rem;">
+            <label><input type="checkbox" checked> Remember me</label>
+            <a href="#" style="color: var(--accent); text-decoration: none;">Forgot Password?</a>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Sign In to Dashboard &rarr;</button>
+        </form>
+        <div style="margin-top: 20px; text-align: center; font-size: 0.85rem; color: var(--text-muted);">
+          Don't have an account? <a href="#" data-view="register" style="color: var(--accent);">Register here</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="view-register" class="view-container hidden" style="padding-top: 100px;">
+    <div style="max-width: 500px; margin: 0 auto; padding: 40px;" class="glass-card">
+      <h3 style="margin-bottom: 8px;">Create Campus Account</h3>
+      <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 24px;">Register as a Student or University Staff Member.</p>
+      
+      <form onsubmit="event.preventDefault(); App.navigate('student-dashboard'); UI.showToast('Account created successfully!', 'success');">
+        <div class="form-group">
+          <label class="form-label">Account Role</label>
+          <select class="form-control">
+            <option value="student">Student Account</option>
+            <option value="staff">Staff / Faculty Account</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-control" placeholder="e.g. Jordan Hayes" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Campus Email</label>
+          <input type="email" class="form-control" placeholder="name@university.edu" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-control" placeholder="At least 8 characters" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Complete Registration &rarr;</button>
+      </form>
+      <div style="margin-top: 20px; text-align: center; font-size: 0.85rem; color: var(--text-muted);">
+        Already registered? <a href="#" data-view="login" style="color: var(--accent);">Sign In</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MAIN APP SHELL (SIDEBAR + MAIN CONTENT AREA FOR DASHBOARDS)
+       ========================================================================== -->
+  <div id="app-shell" class="app-shell" style="display: none;">
+
+    <!-- Sidebar Navigation -->
+    <aside class="app-sidebar">
+      <div>
+        <div class="sidebar-menu">
+          <div class="menu-label">NAVIGATE</div>
+          <a href="#" class="nav-link active" data-view="student-dashboard">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+            Dashboard
+          </a>
+          <a href="#" class="nav-link" data-view="new-complaint">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            New Complaint
+          </a>
+          <a href="#" class="nav-link" onclick="UI.toggleNotificationDrawer()">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+            Notifications
+          </a>
+
+          <div class="menu-label">WORKSPACE</div>
+          <a href="#" class="nav-link" data-view="profile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            Profile & Activity
+          </a>
+          <a href="#" class="nav-link" data-view="settings">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+            Portal Settings
+          </a>
+        </div>
+      </div>
+
+      <!-- User Profile Footer Badge in Sidebar -->
+      <div class="user-profile-badge">
+        <div class="avatar-small">JH</div>
+        <div class="user-info-text">
+          <span class="user-name">Jordan Hayes</span>
+          <span class="user-role" id="user-role-label">STUDENT</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Content Container -->
+    <main class="app-main-content">
+
+      <!-- ==========================================================================
+           3. STUDENT DASHBOARD VIEW
+           ========================================================================== -->
+      <div id="view-student-dashboard" class="view-container">
+        <div class="view-header">
+          <div>
+            <h2 class="view-title">Student Resolution Workspace</h2>
+            <p class="view-subtitle">Track your campus complaints, view AI routing status, and communicate with facility staff.</p>
+          </div>
+          <button class="btn btn-primary" data-view="new-complaint">+ Submit New Complaint</button>
+        </div>
+
+        <!-- KPI Cards Grid -->
+        <div class="kpi-grid">
+          <div class="glass-card kpi-card">
+            <div class="kpi-header">
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Total Complaints</span>
+              <div class="kpi-icon-wrap" style="background: rgba(124, 58, 237, 0.15); color: var(--accent);">📋</div>
+            </div>
+            <div class="kpi-value" id="kpi-student-total">0</div>
+            <div class="kpi-footer"><span class="trend-up">↑ 12%</span> vs last semester</div>
+          </div>
+
+          <div class="glass-card kpi-card">
+            <div class="kpi-header">
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Pending Action</span>
+              <div class="kpi-icon-wrap" style="background: rgba(245, 158, 11, 0.15); color: var(--status-pending);">⏳</div>
+            </div>
+            <div class="kpi-value" id="kpi-student-pending" style="color: var(--status-pending);">0</div>
+            <div class="kpi-footer">In active review</div>
+          </div>
+
+          <div class="glass-card kpi-card">
+            <div class="kpi-header">
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Resolved Tickets</span>
+              <div class="kpi-icon-wrap" style="background: rgba(16, 185, 129, 0.15); color: var(--status-resolved);">✅</div>
+            </div>
+            <div class="kpi-value" id="kpi-student-resolved" style="color: var(--status-resolved);">0</div>
+            <div class="kpi-footer"><span class="trend-up">98.2%</span> satisfaction</div>
+          </div>
+
+          <div class="glass-card kpi-card">
+            <div class="kpi-header">
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Rejected / Invalid</span>
+              <div class="kpi-icon-wrap" style="background: rgba(239, 68, 68, 0.15); color: var(--status-rejected);">🚫</div>
+            </div>
+            <div class="kpi-value" id="kpi-student-rejected" style="color: var(--status-rejected);">0</div>
+            <div class="kpi-footer">Duplicate reports</div>
+          </div>
+        </div>
+
+        <!-- Charts Grid -->
+        <div class="dashboard-grid-2col">
+          <div class="glass-card chart-card">
+            <h3 style="font-size: 1rem;">Monthly Complaint Volume Trends</h3>
+            <div class="chart-container">
+              <canvas id="chart-student-monthly"></canvas>
+            </div>
+          </div>
+
+          <div class="glass-card chart-card">
+            <h3 style="font-size: 1rem;">Category Breakdown</h3>
+            <div class="chart-container">
+              <canvas id="chart-student-category"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Data Table Container -->
+        <div class="glass-card table-card">
+          <div class="table-toolbar">
+            <h3 style="font-size: 1.1rem;">My Active & Past Complaints</h3>
+            <div class="filter-actions">
+              <div class="search-box-wrap">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="table-search-input" class="form-control" placeholder="Search by ID, title, department...">
+              </div>
+              <select id="filter-status-select" class="form-control" style="width: 140px;">
+                <option value="all">All Statuses</option>
+                <option value="pending">Pending</option>
+                <option value="investigating">Investigating</option>
+                <option value="resolved">Resolved</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="table-wrapper">
+            <table class="custom-table">
+              <thead>
+                <tr>
+                  <th>Ticket ID</th>
+                  <th>Title & Date</th>
+                  <th>Department</th>
+                  <th>Status</th>
+                  <th>Priority</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="complaints-table-body">
+                <!-- Dynamically populated by App.renderCurrentTable() -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==========================================================================
+           4. NEW COMPLAINT FORM VIEW
+           ========================================================================== -->
+      <div id="view-new-complaint" class="view-container hidden">
+        <div class="view-header">
+          <div>
+            <h2 class="view-title">Submit New Campus Ticket</h2>
+            <p class="view-subtitle">Report a facility or academic issue with AI auto-priority suggestions.</p>
+          </div>
+          <button class="btn btn-glass" data-view="student-dashboard">&larr; Back to Dashboard</button>
+        </div>
+
+        <div style="max-width: 800px; margin: 0 auto;" class="glass-card">
+          <form id="form-new-complaint" style="padding: 32px;">
+            <div class="form-group">
+              <label class="form-label">Complaint Title *</label>
+              <input type="text" id="complaint-title" class="form-control" placeholder="e.g., Hostel Block B Hot Water Heater Failure" required>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+              <div class="form-group">
+                <label class="form-label">Category *</label>
+                <select id="complaint-category" class="form-control" required>
+                  <option value="Hostel & Housing">Hostel & Housing</option>
+                  <option value="IT & Wi-Fi">IT & Infrastructure</option>
+                  <option value="Academic & Labs">Academic & Labs</option>
+                  <option value="Cafeteria & Dining">Cafeteria & Dining</option>
+                  <option value="Campus Security">Campus Security</option>
+                  <option value="HVAC & Electrical">HVAC & Electrical</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Assigned Department *</label>
+                <select id="complaint-department" class="form-control" required>
+                  <option value="Hostel & Housing Services">Hostel & Housing Services</option>
+                  <option value="IT Infrastructure & Wi-Fi">IT Infrastructure & Wi-Fi</option>
+                  <option value="Academic & Lab Facilities">Academic & Lab Facilities</option>
+                  <option value="Cafeteria & Dining Services">Cafeteria & Dining Services</option>
+                  <option value="Electrical & HVAC Maintenance">Electrical & HVAC Maintenance</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Priority Level</label>
+              <select id="complaint-priority" class="form-control">
+                <option value="Low">Low - Normal Maintenance</option>
+                <option value="Medium" selected>Medium - Attention Needed</option>
+                <option value="High">High - Impairing Daily Activities</option>
+                <option value="Urgent">Urgent - Emergency / Safety Hazard</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Detailed Description *</label>
+              <textarea id="complaint-description" class="form-control" placeholder="Provide full details, room number, or specific equipment IDs..." required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Drag & Drop Image Attachments</label>
+              <div id="drag-drop-zone" class="drag-drop-zone">
+                <div class="upload-icon">📁</div>
+                <div style="font-weight: 600; color: #FFF; font-size: 0.9rem;">Drop photos or documents here</div>
+                <div style="font-size: 0.78rem; color: var(--text-dim); margin-top: 4px;">Supports PNG, JPG, PDF up to 15MB</div>
+                <input type="file" id="complaint-file-input" style="display: none;" multiple>
+              </div>
+              <div id="uploaded-files-list" class="uploaded-files-list"></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 20px;">
+              Submit Ticket to AI Queue &rarr;
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- ==========================================================================
+           5. STAFF DASHBOARD VIEW
+           ========================================================================== -->
+      <div id="view-staff-dashboard" class="view-container hidden">
+        <div class="view-header">
+          <div>
+            <h2 class="view-title">Facility Staff Operations Hub</h2>
+            <p class="view-subtitle">Manage assigned maintenance tasks, update status, and log official inspection notes.</p>
+          </div>
+          <button class="btn btn-glass" onclick="ExportManager.exportToCSV()">Export Work Orders (CSV)</button>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="glass-card kpi-card">
+            <span style="font-size: 0.8rem; color: var(--text-muted);">Assigned to Me</span>
+            <div class="kpi-value" id="kpi-staff-assigned" style="color: var(--accent);">0</div>
+            <div class="kpi-footer">Active task queue</div>
+          </div>
+          <div class="glass-card kpi-card">
+            <span style="font-size: 0.8rem; color: var(--text-muted);">In Progress / Pending</span>
+            <div class="kpi-value" id="kpi-staff-pending" style="color: var(--status-pending);">0</div>
+            <div class="kpi-footer">Under active repair</div>
+          </div>
+          <div class="glass-card kpi-card">
+            <span style="font-size: 0.8rem; color: var(--text-muted);">Resolved Today</span>
+            <div class="kpi-value" id="kpi-staff-resolved" style="color: var(--status-resolved);">0</div>
+            <div class="kpi-footer">Average resolution: 2.4 hrs</div>
+          </div>
+        </div>
+
+        <div class="glass-card chart-card" style="margin-bottom: 32px;">
+          <h3 style="font-size: 1rem;">Daily Task Velocity & Resolution Rate</h3>
+          <div class="chart-container">
+            <canvas id="chart-staff-velocity"></canvas>
+          </div>
+        </div>
+
+        <div class="glass-card table-card">
+          <h3>Assigned Technical Work Orders</h3>
+          <div class="table-wrapper">
+            <table class="custom-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Title</th>
+                  <th>Department</th>
+                  <th>Status</th>
+                  <th>Priority</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="staff-table-body">
+                <!-- Rendered dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==========================================================================
+           6. ADMIN DASHBOARD VIEW
+           ========================================================================== -->
+      <div id="view-admin-dashboard" class="view-container hidden">
+        <div class="view-header">
+          <div>
+            <h2 class="view-title">Executive AI Analytics Dashboard</h2>
+            <p class="view-subtitle">University-wide resolution metrics, department heatmaps, and staff workload management.</p>
+          </div>
+          <div style="display: flex; gap: 10px;">
+            <button class="btn btn-glass" onclick="ExportManager.exportToCSV()">Export Excel</button>
+            <button class="btn btn-primary" onclick="ExportManager.exportToPDF()">Export PDF Report</button>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="glass-card kpi-card">
+            <span style="font-size: 0.8rem; color: var(--text-muted);">Total Campus Complaints</span>
+            <div class="kpi-value" id="kpi-admin-total">1,420</div>
+            <div class="kpi-footer">Across 12 departments</div>
+          </div>
+          <div class="glass-card kpi-card">
+            <span style="font-size: 0.8rem; color: var(--text-muted);">Overall Resolution Rate</span>
+            <div class="kpi-value" id="kpi-admin-resolved" style="color: var(--status-resolved);">96.4%</div>
+            <div class="kpi-footer">+1.8% benchmark improvement</div>
+          </div>
+          <div class="glass-card kpi-card">
+            <span style="font-size: 0.8rem; color: var(--text-muted);">Active Campus Users</span>
+            <div class="kpi-value" id="kpi-admin-users" style="color: var(--accent-cyan);">8,450</div>
+            <div class="kpi-footer">Students & Staff</div>
+          </div>
+          <div class="glass-card kpi-card">
+            <span style="font-size: 0.8rem; color: var(--text-muted);">Managed Departments</span>
+            <div class="kpi-value" id="kpi-admin-depts">12</div>
+            <div class="kpi-footer">48 active technicians</div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid-equal">
+          <div class="glass-card chart-card">
+            <h3 style="font-size: 1rem;">Overall Complaint Volume Trends</h3>
+            <div class="chart-container">
+              <canvas id="chart-admin-trends"></canvas>
+            </div>
+          </div>
+          <div class="glass-card chart-card">
+            <h3 style="font-size: 1rem;">Department Efficiency Breakdown (%)</h3>
+            <div class="chart-container">
+              <canvas id="chart-admin-departments"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==========================================================================
+           7. PROFILE VIEW
+           ========================================================================== -->
+      <div id="view-profile" class="view-container hidden">
+        <div class="view-header">
+          <h2 class="view-title">User Account & Profile</h2>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 300px 1fr; gap: 24px;">
+          <div class="glass-card" style="padding: 24px; text-align: center;">
+            <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%); margin: 0 auto 16px; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 800; color: #FFF;">JH</div>
+            <h3 id="profile-name-heading">Jordan Hayes</h3>
+            <div id="profile-role-badge" class="badge badge-pending" style="margin-top: 8px;">STUDENT</div>
+            <div style="font-size: 0.82rem; color: var(--text-dim); margin-top: 16px;">Computer Science & Engineering</div>
+            <div style="font-size: 0.82rem; color: var(--text-dim);">Student ID: STU-2024-8841</div>
+          </div>
+
+          <div class="glass-card" style="padding: 24px;">
+            <h3 style="margin-bottom: 20px;">Edit Account Information</h3>
+            <form onsubmit="event.preventDefault(); UI.showToast('Profile updated!', 'success');">
+              <div class="form-group">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-control" value="Jordan Hayes">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control" value="jordan.hayes@campus.edu">
+              </div>
+              <button type="submit" class="btn btn-primary" style="margin-top: 10px;">Save Profile Changes</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==========================================================================
+           8. SETTINGS VIEW
+           ========================================================================== -->
+      <div id="view-settings" class="view-container hidden">
+        <div class="view-header">
+          <h2 class="view-title">Portal Configuration & Preferences</h2>
+        </div>
+
+        <div class="glass-card" style="padding: 32px; max-width: 700px;">
+          <h3 style="margin-bottom: 20px;">Notification Preferences</h3>
+          <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 32px;">
+            <label style="display: flex; justify-content: space-between; align-items: center;">
+              <span>Email Alerts for Status Updates</span>
+              <input type="checkbox" checked>
+            </label>
+            <label style="display: flex; justify-content: space-between; align-items: center;">
+              <span>SMS Critical Emergency Alerts</span>
+              <input type="checkbox" checked>
+            </label>
+            <label style="display: flex; justify-content: space-between; align-items: center;">
+              <span>AI Priority Smart Notifications</span>
+              <input type="checkbox" checked>
+            </label>
+          </div>
+
+          <h3 style="margin-bottom: 20px;">Security</h3>
+          <button class="btn btn-glass" onclick="UI.showToast('2FA settings opened', 'info')">Enable Two-Factor Authentication (2FA)</button>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ==========================================================================
+       MODALS & SLIDE DRAWER
+       ========================================================================== -->
+  
+  <!-- Complaint Detail Modal -->
+  <div id="modal-complaint-detail" class="modal-overlay">
+    <div class="modal-container">
+      <div class="modal-header">
+        <div>
+          <span id="detail-modal-id" style="font-size: 0.8rem; font-weight: 700; color: var(--accent);">CMP-0000</span>
+          <h3 id="detail-modal-title" class="modal-title">Ticket Title</h3>
+        </div>
+        <button class="modal-close-btn" onclick="UI.closeModal('modal-complaint-detail')">&times;</button>
+      </div>
+      <div class="modal-body" style="display: flex; flex-direction: column; gap: 16px;">
+        <div style="display: flex; gap: 12px; font-size: 0.85rem;">
+          <span style="color: var(--text-dim);">Department: <strong id="detail-modal-dept" style="color:#FFF;">-</strong></span>
+          <span style="color: var(--text-dim);">Category: <strong id="detail-modal-category" style="color:#FFF;">-</strong></span>
+          <span style="color: var(--text-dim);">Status: <strong id="detail-modal-status" style="color:var(--accent);">Pending</strong></span>
+        </div>
+        <div style="background: rgba(0,0,0,0.3); padding: 14px; border-radius: 10px; font-size: 0.9rem;" id="detail-modal-desc">
+          Complaint details...
+        </div>
+
+        <h4 style="font-size: 0.95rem; margin-top: 10px;">Activity Timeline & Audit Feed</h4>
+        <div id="detail-modal-timeline" class="timeline-feed">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-glass" onclick="UI.closeModal('modal-complaint-detail')">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Update Status Modal (Staff/Admin) -->
+  <div id="modal-update-status" class="modal-overlay">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 class="modal-title">Update Ticket Resolution Status</h3>
+        <button class="modal-close-btn" onclick="UI.closeModal('modal-update-status')">&times;</button>
+      </div>
+      <form id="form-update-status">
+        <input type="hidden" id="update-modal-complaint-id">
+        <div class="form-group">
+          <label class="form-label">New Status</label>
+          <select id="update-modal-status-select" class="form-control">
+            <option value="Pending">Pending</option>
+            <option value="Investigating">Investigating</option>
+            <option value="Resolved">Resolved</option>
+            <option value="Rejected">Rejected</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Resolution / Inspection Note</label>
+          <textarea id="update-modal-note" class="form-control" placeholder="Describe actions taken or reason for status change..."></textarea>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-glass" onclick="UI.closeModal('modal-update-status')">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Status Update</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Notifications Slide Drawer -->
+  <div id="notification-drawer" class="drawer-overlay">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h3>Notifications & Alerts</h3>
+        <button class="modal-close-btn" onclick="UI.toggleNotificationDrawer()">&times;</button>
+      </div>
+      <div class="drawer-body">
+        <div class="notification-card unread">
+          <div class="notif-icon">✦</div>
+          <div class="notif-content">
+            <span class="notif-title">Complaint CMP-9042 Assigned</span>
+            <span style="color: var(--text-muted);">Elena Rostova was assigned to your hot water heater issue.</span>
+            <span class="notif-time">10 mins ago</span>
+          </div>
+        </div>
+
+        <div class="notification-card">
+          <div class="notif-icon">⚡</div>
+          <div class="notif-content">
+            <span class="notif-title">AI Department Auto-Routing</span>
+            <span style="color: var(--text-muted);">Ticket CMP-9041 classified under IT Infrastructure.</span>
+            <span class="notif-time">1 hour ago</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Application JavaScript Modules -->
+  <script src="js/mock-data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/canvas-bg.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/modals.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
